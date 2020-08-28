@@ -1,0 +1,1 @@
+Use https://github.com/CSUF-CPSC121-2020F/cppaudit-graphics-template as a template for a repository that uses cppaudit-graphics.
